@@ -19,6 +19,8 @@ class HomeScreen extends StatelessWidget {
     Hotel(image: "assets/images/hotel2.png", title: "Sahel"),
     Hotel(image: "assets/images/hotel4.png", title: "marsa matroh"),
     Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
+    Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
+    Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
   ];
 
   @override
