@@ -1,27 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_first_app_oct/hotel%20app/rusable_Widget/hotel_card.dart';
+import '../hotel app/data_model/data_model.dart';
 
-
-class Hotel {
-  final String image; //"assets/images/hotel.png",
-  final String title; //hotel title
-
-  Hotel({required this.image, required this.title});
-}
 
 class HomeScreen extends StatelessWidget {
-  final List<Hotel> hotels = [
-    Hotel(image: "assets/images/hotel.png", title: "Sharm El Shikh"),
-    Hotel(image: "assets/images/hotel2.png", title: "Alexandria"),
-    Hotel(image: "assets/images/hotel3.jpg", title: "Cairo"),
-    Hotel(image: "assets/images/hotel4.png", title: "ALEAN ELSO5Na"),
-    Hotel(image: "assets/images/hotel.png", title: "Dahab"),
-    Hotel(image: "assets/images/hotel2.png", title: "Sahel"),
-    Hotel(image: "assets/images/hotel4.png", title: "marsa matroh"),
-    Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
-    Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
-    Hotel(image: "assets/images/hotel3.jpg", title: "Elalamen"),
-  ];
 
   @override
   Widget build(BuildContext context) {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'hotel app/hotel_home_screen.dart';
+import 'screens/hotel_home_screen.dart';
 
 
 void main() {

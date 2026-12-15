@@ -5,7 +5,7 @@ class HotelCard extends StatelessWidget {
   final String image; //"assets/images/hotel.png",
   final String title; //hotel title
 
-  HotelCard({super.key, required this.image, required this.title});
+  HotelCard({required this.image, required this.title});
 
   @override
   Widget build(BuildContext context) {
