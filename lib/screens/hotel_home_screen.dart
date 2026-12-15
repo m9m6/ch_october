@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_first_app_oct/hotel%20app/rusable_Widget/hotel_card.dart';
-import '../hotel app/data_model/data_model.dart';
+import '../data_model/data_model.dart';
+import '../rusable_Widget/hotel_card.dart';
 
 
 class HomeScreen extends StatelessWidget {
